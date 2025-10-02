@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  display: flex;
+  gap: 250px;
+}
+
+.title {
+  margin-top: 300px;
+  font-family: "Uncial Antiqua";
+  font-weight: 900;
+  font-size: 68px;
+  color: red;
+}
+.container {
+  display: flex;
+  border: 1px solid;
+  flex-wrap: wrap;
+  max-width: 800px;
+  max-height: 800px;
+}
+.container div {
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
+  background: lightgray;
+  border: 1px solid rgb(0, 0, 0);
+}
+
+.buttons {
+  margin-left: 100px;
+}
